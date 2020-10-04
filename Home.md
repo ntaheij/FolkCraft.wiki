@@ -13,4 +13,4 @@
 
 ## Discord
 * [[Discord Commands|discord-commands]]
-* [[Discord Werking|discord-werking
+* [[Discord Werking|discord-werking]]
