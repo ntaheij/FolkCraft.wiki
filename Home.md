@@ -4,11 +4,9 @@
 
 ## Commands
 * [[Folk Commands|folk-commands]]
-* [[Global Commands|global-commands]]
 * [[Discord Commands|discord-commands]]
 
 ## Events
-* [[Global Events|global-events]]
 * [[Quests|quests]]
 
 ## Discord
