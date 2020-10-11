@@ -1,6 +1,6 @@
 # Folk Commands
 
-> Hier staan alle commandos die jij kan uitvoeren als speler, mits je permissie hebt.
+> Hier staan alle folk commandos die jij kan uitvoeren als speler, mits je permissie hebt.
 ***
 [] = verplicht || <> = optioneel
 ***
