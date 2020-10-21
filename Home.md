@@ -14,3 +14,7 @@
 ## Discord
 * [[Discord Commands|discord-commands]]
 * [[Discord Werking|discord-werking]]
+
+## Overig
+* [[Custom Enchants|custom-enchants]]
+* [[Verboden Itmes|verboden-items]]
